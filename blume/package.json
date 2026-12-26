@@ -11,13 +11,23 @@
     "preview": "blume preview"
   },
   "dependencies": {
-    "blume": "2.2.7",
+    "blume": "2.3.2",
     "zod": "^4.6.7"
   },
   "overrides": {
-    "@astrojs/react": "7.0.1",
+    "@mapbox/node-pre-gyp": {
+      "tar": "8.1.10"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "6.1.6"
+    },
     "@vercel/routing-utils": {
       "path-to-regexp": "6.3.0"
+    },
+    "css-what": "8.1.0",
+    "domutils": "4.1.2",
+    "epub-gen-memory": {
+      "css-select": "7.0.0"
     }
   }
 }
