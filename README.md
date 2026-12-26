@@ -26,7 +26,7 @@ Generated directories (`blume/.astro`, `blume/.blume`, and `blume/dist`) and dep
 
 ## Local development
 
-Use Node.js 24.18.0, the LTS version pinned by [.nvmrc](.nvmrc).
+Use Node.js 24.24.0, the LTS version pinned by [.nvmrc](.nvmrc).
 
 ```bash
 cd blume
